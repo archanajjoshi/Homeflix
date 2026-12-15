@@ -58,6 +58,21 @@ tfplan
 *.pfx
 /kubeconfig
 /kubeconfig.*
+*.auto.tfvars
+
+# Real inventories and host-specific values; commit the *.example counterpart
+infra/ansible/inventory/*.ini
+!infra/ansible/inventory/*.example.ini
+inventory.ini
+!inventory.example.ini
+
+# Vagrant
+.vagrant/
+*.box
+
+# Ansible
+*.retry
+.ansible/
 
 # Python artifacts
 __pycache__/
